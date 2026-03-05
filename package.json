@@ -6,10 +6,10 @@
   "scripts": {
     "dev:web": "pnpm --filter @crb/web dev",
     "dev:api": "pnpm --filter @crb/api dev",
-    "build": "pnpm -r build",
-    "typecheck": "pnpm -r typecheck",
-    "lint": "pnpm -r lint",
-    "test": "pnpm -r test",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "lint": "pnpm -r --if-present lint",
+    "test": "pnpm -r --if-present test",
     "format": "prettier --check .",
     "format:write": "prettier --write ."
   }

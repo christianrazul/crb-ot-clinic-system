@@ -1,12 +1,5 @@
 import { Hono } from 'hono'
-import { z } from 'zod'
-
-const createClientSchema = z.object({
-  firstName: z.string().min(1),
-  lastName: z.string().min(1),
-  guardianName: z.string().min(1),
-  guardianPhone: z.string().min(1),
-})
+import { createClientSchema } from '@crb/shared'
 
 export const clientRoutes = new Hono()
 
