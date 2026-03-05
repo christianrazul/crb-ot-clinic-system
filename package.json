@@ -1,0 +1,16 @@
+{
+  "name": "crb-ot-clinic-system",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.5.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @crb/web dev",
+    "dev:api": "pnpm --filter @crb/api dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "format": "prettier --check .",
+    "format:write": "prettier --write ."
+  }
+}
