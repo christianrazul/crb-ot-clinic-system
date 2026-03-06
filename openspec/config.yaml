@@ -1,0 +1,18 @@
+schema: spec-driven
+context: |
+  CRB OT Clinic Operations Management System is an offline-first monorepo.
+  Stack: React + TypeScript + Vite (web), Hono + Drizzle + Postgres (api),
+  Dexie for local storage/sync, and shared Zod contracts in packages/shared.
+rules:
+  proposal:
+    - Keep proposals aligned to clinic operational workflows and role-based outcomes.
+    - Name capabilities in kebab-case and map each capability to a concrete module.
+  specs:
+    - Use SHALL/MUST language and include at least one scenario per requirement.
+    - Include money fields in centavos and explicitly mention role constraints when relevant.
+  design:
+    - Document offline-first behavior and sync conflict handling decisions.
+    - Call out deployment assumptions for web (Vercel) and API (Railway/Vercel).
+  tasks:
+    - Use ordered checkbox tasks with implementation, validation, and docs updates.
+    - Keep each task small enough to complete in one focused coding session.

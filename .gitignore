@@ -10,3 +10,7 @@ test-results/
 .env.*
 !.env.example
 .DS_Store
+
+# Ensure OpenSpec artifacts are tracked even when users have global ignore rules.
+!openspec/
+!openspec/**
