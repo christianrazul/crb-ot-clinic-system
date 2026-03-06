@@ -2,11 +2,6 @@
   "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
     "target": "ES2022",
-    "baseUrl": ".",
-    "paths": {
-      "@crb/shared": ["packages/shared/src/index.ts"],
-      "@crb/shared/*": ["packages/shared/src/*"]
-    },
     "strict": true,
     "skipLibCheck": true,
     "esModuleInterop": true,

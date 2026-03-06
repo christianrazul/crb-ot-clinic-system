@@ -5,7 +5,7 @@ import type {
   SESSION_TYPES,
   STAFF_TYPES,
   USER_ROLES,
-} from './constants'
+} from './constants.js'
 
 export type UserRole = (typeof USER_ROLES)[number]
 export type StaffType = (typeof STAFF_TYPES)[number]

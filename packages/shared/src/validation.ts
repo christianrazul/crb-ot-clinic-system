@@ -6,7 +6,7 @@ import {
   SESSION_TYPES,
   STAFF_TYPES,
   USER_ROLES,
-} from './constants'
+} from './constants.js'
 
 export const userRoleSchema = z.enum(USER_ROLES)
 export const staffTypeSchema = z.enum(STAFF_TYPES)
