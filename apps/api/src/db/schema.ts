@@ -8,14 +8,14 @@ import {
   uuid,
 } from 'drizzle-orm/pg-core'
 
-export const userRoleEnum = pgEnum('user_role', ['admin', 'secretary', 'therapist'])
+export const userRoleEnum = pgEnum('user_role', ['owner', 'secretary', 'therapist'])
 export const staffTypeEnum = pgEnum('staff_type', [
   'ot',
   'ot_aide',
   'st',
   'sped_teacher',
   'secretary',
-  'admin',
+  'owner',
 ])
 
 export const clientStatusEnum = pgEnum('client_status', [

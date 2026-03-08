@@ -1,12 +1,16 @@
 @import 'tailwindcss';
 
 :root {
-  --background: 210 20% 98%;
-  --foreground: 222.2 47.4% 11.2%;
+  --background: 38 44% 96%;
+  --foreground: 214 39% 14%;
   --card: 0 0% 100%;
-  --card-foreground: 222.2 47.4% 11.2%;
-  --muted-foreground: 215.4 16.3% 46.9%;
-  --border: 214.3 31.8% 91.4%;
+  --card-foreground: 214 39% 14%;
+  --muted: 38 36% 92%;
+  --muted-foreground: 215 14% 39%;
+  --border: 32 25% 84%;
+  --accent: 171 61% 31%;
+  --accent-foreground: 44 100% 98%;
+  --accent-soft: 170 52% 92%;
 }
 
 @theme inline {
@@ -14,20 +18,35 @@
   --color-foreground: hsl(var(--foreground));
   --color-card: hsl(var(--card));
   --color-card-foreground: hsl(var(--card-foreground));
+  --color-muted: hsl(var(--muted));
   --color-muted-foreground: hsl(var(--muted-foreground));
   --color-border: hsl(var(--border));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-accent-soft: hsl(var(--accent-soft));
 }
 
 * {
   border-color: hsl(var(--border));
 }
 
+html {
+  background: hsl(var(--background));
+}
+
 body {
   margin: 0;
   min-width: 320px;
-  background: hsl(var(--background));
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, hsl(var(--accent) / 0.12), transparent 28%),
+    linear-gradient(180deg, hsl(var(--background)), hsl(35 42% 93%));
   color: hsl(var(--foreground));
   font-family: 'Instrument Sans', 'Segoe UI', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
 }

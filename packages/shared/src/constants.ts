@@ -1,4 +1,4 @@
-export const USER_ROLES = ['admin', 'secretary', 'therapist'] as const
+export const USER_ROLES = ['owner', 'secretary', 'therapist'] as const
 
 export const STAFF_TYPES = [
   'ot',
@@ -6,7 +6,7 @@ export const STAFF_TYPES = [
   'st',
   'sped_teacher',
   'secretary',
-  'admin',
+  'owner',
 ] as const
 
 export const CLIENT_STATUSES = [

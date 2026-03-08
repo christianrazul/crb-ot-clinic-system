@@ -2,6 +2,7 @@ import { drizzle } from 'drizzle-orm/postgres-js'
 import postgres from 'postgres'
 
 let dbInstance: ReturnType<typeof drizzle> | null = null
+let queryClientInstance: ReturnType<typeof postgres> | null = null
 
 export function getDb() {
   if (dbInstance) {
@@ -13,7 +14,17 @@ export function getDb() {
     throw new Error('DATABASE_URL is required to initialize the database connection')
   }
 
-  const queryClient = postgres(url, { prepare: false })
-  dbInstance = drizzle(queryClient)
+  queryClientInstance = postgres(url, { prepare: false })
+  dbInstance = drizzle(queryClientInstance)
   return dbInstance
+}
+
+export async function closeDb() {
+  if (!queryClientInstance) {
+    return
+  }
+
+  await queryClientInstance.end({ timeout: 5 })
+  queryClientInstance = null
+  dbInstance = null
 }

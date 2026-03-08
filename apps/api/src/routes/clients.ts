@@ -1,7 +1,10 @@
 import { Hono } from 'hono'
 import { createClientSchema } from '@crb/shared'
+import { requireRoles } from '../authorization.js'
 
 export const clientRoutes = new Hono()
+
+clientRoutes.use('*', requireRoles(['owner', 'secretary']))
 
 clientRoutes.get('/', (c) => {
   return c.json({
